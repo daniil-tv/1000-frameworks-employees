@@ -1,10 +1,10 @@
 # Web Developer
 
-**0.1.0 · Working draft** for marketing websites. The operator describes a business goal. The developer determines the next step, identifies missing evidence and carries the work through release and measurement.
+**0.2.0 · Working draft** for marketing websites. The operator describes a business goal. The developer determines the next step, identifies missing evidence and carries the work through release and measurement.
 
 Start with [the operating instructions](SKILL.md), then use the [12-stage workflow](references/workflow.md) and [quality policy](references/quality.md). Copy this directory into your agent's skills directory as `web-developer`. Keep project data outside this public package.
 
-## First executable check
+## Static build check
 
 From this directory, use Python 3.10+ with no external packages.
 
@@ -25,4 +25,18 @@ Exit 0 means these checks passed, 1 means defects, 2 means the check was blocked
 
 ## Scope of this release
 
-Includes operating instructions, review criteria and a local static build checker with tests. Keyword data connectors, browser automation, publishing and monitoring are planned integrations. Availability depends on the host environment. No credentials are included.
+Includes operating instructions, review criteria and tested tools for demand mapping, project reviews and static inventory. Keyword data connectors, browser automation, publishing and monitoring are planned integrations. Availability depends on the host environment. No credentials are included.
+
+## 0.2.0 operator tools
+
+Read the [operator guide](references/operator.md) before starting a project. See the [verification report](references/verification.md) for tested scope. Commands run locally with Python 3.10+ and the standard library.
+
+| Command | Purpose |
+|---|---|
+| `python3 scripts/project.py init ../private-site` | Create a fresh private ledger outside the package |
+| `python3 scripts/project.py status ../private-site` | Locate the first unresolved review |
+| `python3 scripts/demand.py ../private-site/demand.csv` | Validate a normalized keyword map |
+| `python3 scripts/check_site.py --full ../private-site/registry.json dist` | Check the static link graph and page inventory |
+| `python3 scripts/project.py preflight ../private-site dist` | Compare the build fingerprint and reviews, then report readiness |
+
+Exit 3 indicates warnings requiring review. No command publishes a website. Keep the private folder and reports outside the deployed directory and public version control.

@@ -1,8 +1,12 @@
 # Web Developer
 
-**0.2.0 · Working draft** for marketing websites. The operator describes a business goal. The developer determines the next step, identifies missing evidence and carries the work through release and measurement.
+**0.3.0 · Working draft** for marketing websites. The operator describes a business goal. The developer determines the next step, identifies missing evidence and carries the work through release and measurement.
 
 Start with [the operating instructions](SKILL.md), then use the [12-stage workflow](references/workflow.md) and [quality policy](references/quality.md). Copy this directory into your agent's skills directory as `web-developer`. Keep project data outside this public package.
+
+## Visual design rules
+
+Use the [rule library](references/design-rules/README.md) for design, implementation and visual review. Start with [001 · Inline links](references/design-rules/001-inline-links.md) and its [reference CSS](references/design-rules/001-inline-links.css).
 
 ## Static build check
 

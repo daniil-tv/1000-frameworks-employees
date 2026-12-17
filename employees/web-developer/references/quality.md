@@ -21,3 +21,7 @@ Stop the affected release for a required FAIL, BLOCKED, missing result or unreso
 ## References
 
 [Google Ads Keyword Planning](https://developers.google.com/google-ads/api/docs/keyword-planning/overview) · [Search requirements](https://developers.google.com/search/docs/essentials/technical) · [Sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) · [AI search](https://developers.google.com/search/docs/appearance/ai-features) · [Spam policies](https://developers.google.com/search/docs/essentials/spam-policies) · [Site moves](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Playwright assertions](https://playwright.dev/docs/test-assertions) · [Web Vitals](https://web.dev/articles/vitals)
+
+## Visual review
+
+For each applicable [design rule](design-rules/README.md), record its ID, component, theme, viewport, state, result and evidence. Recheck after changes to shared styles or fonts. Record missing browser evidence as BLOCKED. A static link crawl only verifies destinations.

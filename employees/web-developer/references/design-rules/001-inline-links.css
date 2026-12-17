@@ -1,0 +1,36 @@
+/* Default surface #ffffff. Apply only to inline text links. */
+a.text-link[href] {
+  color: var(--link-default, #075ab8);
+  text-decoration-line: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-skip-ink: auto;
+  overflow-wrap: anywhere;
+}
+
+a.text-link[href]:visited {
+  color: var(--link-visited, #753990);
+}
+
+@media (hover: hover) {
+  a.text-link[href]:hover {
+    color: var(--link-hover, #ba3218);
+  }
+}
+
+a.text-link[href]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+a.text-link[href]:active {
+  text-decoration-thickness: 2px;
+}
+
+/* Example surface #171727. */
+[data-link-theme="dark"] {
+  --link-default: #88c4ff;
+  --link-visited: #d7adff;
+  --link-hover: #ff9988;
+}

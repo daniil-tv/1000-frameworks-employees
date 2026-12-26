@@ -1,3 +1,5 @@
+Legacy standalone package. For unified SEO/GEO install [seo-specialist](../seo-specialist/README.md).
+
 # GEO Specialist
 Version 1.1.0 — 2026-12-17. Independent AI employee for generative search. Complements SEO Specialist and Copywriter; owns AI visibility, source strategy and measurement. Install the entire folder, not only SKILL.md.
 

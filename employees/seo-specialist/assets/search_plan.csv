@@ -1,0 +1,1 @@
+cluster_id,market,language,intent,query_source,prompt_ids,target_url,external_source,observed_at,seo_baseline,geo_baseline,business_baseline,evidence,hypothesis,action,priority,owner,success_rule,review_date,rollback,decision

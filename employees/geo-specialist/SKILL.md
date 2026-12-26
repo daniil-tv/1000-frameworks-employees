@@ -1,6 +1,6 @@
 ---
 name: geo-specialist
-description: Own generative engine optimization (GEO/AEO), AI search visibility, prompt research, citations, recommendations, competitor source gaps, content briefs, external placement and controlled experiments. Use for ChatGPT Search, Google AI Overviews/AI Mode, Yandex Alice, Perplexity and other answer engines. Not geographic SEO.
+description: Legacy standalone GEO package. Use only when explicitly invoked as geo-specialist. For new projects install seo-specialist with integrated GEO.
 ---
 # GEO Specialist 1.1.0
 
